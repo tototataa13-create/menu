@@ -431,7 +431,12 @@ const CAT_PLANTES = {
   id:"plantes", name:"Jaune", cls:"g1", tint:"t1",
   image:"cate/jaune.PNG",
   items:[
-    { id:"p1", flavors:["Super Roof"], name:"Super ⚠️", desc:"Origine : 🇪🇸", price:1, emoji:"⚠️", image:"Cate1/dry.jpg", video:"Cate1/caca.mp4", prices:[ {label:"5G", delivery:100, meetup:90 } ] },
+    { id:"p1", image:"images/produits/p1.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Monstera", desc:"Pot 19 cm", price:24, emoji:"🪴",
+      info:"Plante d'intérieur facile d'entretien. Un arrosage par semaine, lumière douce.",
+      prices:[ { label:"1 plante", delivery:24, meetup:20 }, { label:"3 plantes", delivery:65, meetup:55 } ] },
+    { id:"p2", image:"images/produits/p2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Cactus duo", desc:"Faciles d'entretien", price:16, emoji:"🌵" },
+    { id:"p3", image:"images/produits/p3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Bonsaï", desc:"Ficus, 30 cm", price:49, emoji:"🌳" },
+    { id:"p4", image:"images/produits/p4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Bouquet séché", desc:"Fleurs locales", price:22, emoji:"💐" }
   ]
 };
 
@@ -444,6 +449,9 @@ const CAT_MAISON = {
       info:"Bougie en cire de soja, parfum cèdre. Environ 40 h de combustion.",
       flavors:["Cèdre","Vanille","Figue"],
       prices:[ { label:"1 bougie", delivery:19, meetup:15 }, { label:"2 bougies", delivery:35, meetup:28 } ] },
+    { id:"m2", image:"images/produits/m2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Gourde inox", desc:"750 ml", price:27, emoji:"🥤" },
+    { id:"m3", image:"images/produits/m3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Diffuseur", desc:"Brume douce", price:35, emoji:"💧" },
+    { id:"m4", image:"images/produits/m4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Plaid recyclé", desc:"Coton, 130 cm", price:59, emoji:"🛋️" }
   ]
 };
 
@@ -453,6 +461,11 @@ const CAT_VOYAGE = {
   image:"cate/weed.PNG",
   items:[
     { id:"a1", image:"images/produits/a1.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Sac à dos", desc:"22 L, étanche", price:69, emoji:"🎒" },
+    { id:"a2", image:"images/produits/a2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Tote bag", desc:"Coton bio", price:15, emoji:"👜" },
+    { id:"a3", image:"images/produits/a3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Lunettes", desc:"Verres polarisés", price:59, emoji:"🕶️" },
+    { id:"a4", image:"images/produits/a4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Carnet", desc:"Papier recyclé", price:12, emoji:"📓",
+      info:"Carnet en papier recyclé, 96 pages, couverture rigide.",
+      prices:[ { label:"1 carnet", delivery:10, meetup:5 }, { label:"3 carnets", delivery:25, meetup:20 } ] }
   ]
 };
 
@@ -461,7 +474,10 @@ const CAT_BEAUTE = {
   id:"beaute", name:"Cali U.S", cls:"g4", tint:"t4",
   image:"cate/cali.PNG",
   items:[
-    { id:"b1", flavors:["Kush Venom🕷️🦠", "Cream Sorbet 🍦🍨", "Permanent Gaz ⛽️🖊️", "Grace Juice 🥤🍇", "Strawberry 🍓"], name:"Katrina 🧌", desc:"Origine : 🇺🇸", price:1, emoji:"🧌", image:"Cate6/Puff.PNG", video:"Cate6/Puff.MP4", prices:[ {label:"1", delivery:80, meetup:70}, {label:"5", delivery:270, meetup:250}, {label:"10", delivery:470, meetup:450}, {label:"50", delivery:1800, meetup:1750}, {label:"100", delivery:3100, meetup:3000 } ] },
+    { id:"b1", image:"images/produits/b1.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Savon naturel", desc:"Lavande, 100 g", price:8, emoji:"🧼" },
+    { id:"b2", image:"images/produits/b2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Crème mains", desc:"Karité bio", price:14, emoji:"🧴" },
+    { id:"b3", image:"images/produits/b3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Brosse bambou", desc:"Poils souples", price:6, emoji:"🪥" },
+    { id:"b4", image:"images/produits/b4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Baume lèvres", desc:"Miel et cire", price:7, emoji:"💄" }
   ]
 };
 
@@ -470,7 +486,10 @@ const CAT_CUISINE = {
   id:"cuisine", name:"Static", cls:"g5", tint:"t5",
   image:"cate/static.PNG",
   items:[
-    { id:"k1", flavors:["ICC🍨🍦"], name:"Tremendos Farm 🦑", desc:"Origine : 🇪🇸", price:1, emoji:"🦑", image:"Cate5/double.PNG", video:"Cate5/double.MP4", prices:[ {label:"5G", delivery:80, meetup:70}, {label:"10G", delivery:130, meetup:110}, {label:"25G", delivery:230, meetup:210}, {label:"50G", delivery:420, meetup:400}, {label:"100G", delivery:800, meetup:750} ] },
+    { id:"k1", image:"images/produits/k1.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Thé vert bio", desc:"Boîte de 50 g", price:12, emoji:"🍵" },
+    { id:"k2", image:"images/produits/k2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Miel local", desc:"Pot de 250 g", price:11, emoji:"🍯" },
+    { id:"k3", image:"images/produits/k3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Bocaux en verre", desc:"Lot de 3", price:18, emoji:"🫙" },
+    { id:"k4", image:"images/produits/k4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Planche en bois", desc:"Hêtre, 35 cm", price:29, emoji:"🪵" }
   ]
 };
 
@@ -480,8 +499,12 @@ const CAT_BIENETRE = {
   image:"cate/frozen.PNG",
   items:[
     { id:"w1", image:"images/produits/w1.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Tapis de yoga", desc:"Liège, 4 mm", price:39, emoji:"🧘" },
+    { id:"w2", image:"images/produits/w2.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Huile essentielle", desc:"Fleur d'oranger", price:15, emoji:"🌸" },
+    { id:"w3", image:"images/produits/w3.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Infusion du soir", desc:"Tilleul, verveine", price:9, emoji:"🌙" },
+    { id:"w4", image:"images/produits/w4.jpg", flavors:["Strain 1","Strain 2","Strain 3"], name:"Bougie massage", desc:"Huile tiède", price:21, emoji:"🕯️" }
   ]
 };
+
 
 /* Ordre d'affichage des catégories sur l'accueil (retire une ligne pour masquer une catégorie) */
 CONFIG.categories = [
@@ -499,8 +522,8 @@ CONFIG.categories = [
    ######################################################### */
 const INFO = {
   about:   "La Centrale Verte 🏭 ton plug 🥇 sur Paris & ces banlieus 🗼. Pour toutes demandes de renseigments ou autres, contacter nous sur nos réseaux (disponible sur la page 🔗).",
-  payment: "Nous acceptons uniquement les paiements en espèces 💶 & crypto-monnaie 🔐, pour l'espèce remis en main propre 🤝 à la réception de votre commande et pour la crypto-monnaie l'hors de la prise de commande ‼️\n\nPS : Les seuls moyens de paiement acceptés sont les espèces 💶 & la crypto-monnaie 🔐, nous ne demanderons jamais d'autre moyens de paiement.",
-  hours:   "Livraison 🚚 : 12H00 à 00H00 - 7/7J\nMeet-UP 📍 : 12H00 à 00H00 - 7/7J\nEnvoie Colis 📦 : International ✈️",
+  payment: "Nous acceptons uniquement les paiements en espèces 💶, remis en main propre 🤝 à la réception de votre commande ‼️\n\nPS : nous ne demandons jamais de paiement avant la livraison, ni par un autre moyen que les espèces.",
+  hours:   "Livraison 🚚 : 12H00 à 00H00 - 7/7J\nMeet-UP 📍 : 12H00 à 00H00 - 7/7J",
   verif:   "Pour tous les nouveaux clients, une vérification est demandée 🔎\n\n🎥 Une vidéo de vous, où vous dites la date du jour à voix haute.\n🪪 Une photo recto verso d’une pièce d’identité qui prouve votre identité.\n\nPS : 🔒 vos données personnelles ne sont pas conservées. Elles sont supprimées dès que votre vérification est validée."
 };
 
@@ -903,7 +926,7 @@ render();
 </script>
 <script>
 /* ===== NOUVEAUTÉS : modifie ici les textes ===== */
-const TICKER = ["🚚 Livraison 12H à 00H - 7J/7J", "⚡ Qualité interdimensionnelle", "📍 Meet-up 12H à 00H - 7J/7J", "🛸 Nouveautés chaque semaine"];
+const TICKER = ["🚚 Livraison 7/7", "⚡ Qualité interdimensionnelle", "📍 Meet-up disponible", "🛸 Nouveautés chaque semaine"];
 const OPEN = { from:12, to:24 };   /* heures d'ouverture : 12h → minuit */
 
 /* bandeau défilant */
@@ -945,6 +968,40 @@ updateOpen(); setInterval(updateOpen, 60000);
   const out = () => { sp.classList.add('out'); setTimeout(() => sp.remove(), 800); };
   setTimeout(out, 2100); sp.addEventListener('click', out);
 })();
+</script>
+<style>
+.puddle{position:fixed;z-index:9999;pointer-events:none;width:var(--s);height:calc(var(--s)*.8);
+  margin:calc(var(--s)*-.4) 0 0 calc(var(--s)*-.5);
+  border-radius:var(--br);transform:rotate(var(--r)) scale(0);
+  background:radial-gradient(circle at 40% 35%,#eaff9a 0,#b6ff2a 30%,#4fcf10 65%,rgba(60,160,10,.2) 100%);
+  box-shadow:0 0 18px 6px rgba(150,240,40,.55),0 0 50px 14px rgba(150,240,40,.25),inset 0 0 14px rgba(255,255,255,.35);
+  animation:pud 4.5s ease-out forwards}
+.puddle::before,.puddle::after{content:"";position:absolute;border-radius:50%;background:#9dff22;box-shadow:0 0 10px 3px rgba(150,240,40,.6)}
+.puddle::before{width:22%;height:22%;left:-18%;top:20%}
+.puddle::after{width:14%;height:14%;right:-14%;bottom:10%}
+@keyframes pud{
+  0%{transform:rotate(var(--r)) scale(0);opacity:1}
+  12%{transform:rotate(var(--r)) scale(1.15);opacity:1}
+  22%{transform:rotate(var(--r)) scale(1)}
+  75%{opacity:.9}
+  100%{transform:rotate(var(--r)) scale(1.05);opacity:0}}
+</style>
+<script>
+/* ===== FLAQUES RADIOACTIVES : un tap = une flaque ===== */
+document.addEventListener('pointerdown', e => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const p = document.createElement('div');
+  const rnd = (a,b) => a + Math.random()*(b-a);
+  p.className = 'puddle';
+  p.style.left = e.clientX + 'px';
+  p.style.top  = e.clientY + 'px';
+  p.style.setProperty('--s', rnd(36,64) + 'px');
+  p.style.setProperty('--r', rnd(0,360) + 'deg');
+  p.style.setProperty('--br', `${rnd(40,65)}% ${rnd(35,60)}% ${rnd(40,65)}% ${rnd(35,60)}% / ${rnd(40,65)}% ${rnd(40,60)}% ${rnd(40,65)}% ${rnd(35,60)}%`);
+  document.body.appendChild(p);
+  setTimeout(() => p.remove(), 4600);
+  tg?.HapticFeedback?.impactOccurred('soft');
+});
 </script>
 </body>
 </html>
